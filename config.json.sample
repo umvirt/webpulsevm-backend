@@ -1,0 +1,15 @@
+{
+"name": "olive",
+"url":"https://example.com/olive/",
+"syncurl": {
+"client": "http://example.com/olive/sync/client.php",
+"reservation": "http://example.com/olive/sync/sync.php",
+"cmdrequest": "http://example.com/olive/sync/cmd.php",
+"cmdresponse": "http://example.com/olive/sync/synccmd.php",
+"screenshot": "http://example.com/olive/sync/screenshot.php",
+"isolist":"http://example.com/olive/sync/synciso.php",
+"firewall":"http://example.com/olive/sync/firewall.php"
+},
+"isodir": "/mnt/iso/"
+
+}

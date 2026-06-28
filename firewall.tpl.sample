@@ -1,0 +1,10 @@
+/usr/bin/firewall-cmd --zone=public --add-rich-rule='
+rule family=ipv4 source address=%ip% forward-port port=6070
+protocol=tcp to-port=5970'
+& /usr/bin/firewall-cmd --zone=public --add-rich-rule='
+rule family=ipv4 source address=%ip% port port=6071 
+protocol=tcp accept'
+& /usr/bin/firewall-cmd --zone=public --add-rich-rule='
+rule family=ipv4 source address=%ip% port port=6072
+protocol=tcp accept'
+
